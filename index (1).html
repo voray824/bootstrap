@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bites - Our Regular Menu Pack</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="py-3 sticky-top">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg">
+                <a class="navbar-brand fw-bold" href="#">Bites</a>
+                <div class="collapse navbar-collapse justify-content-end">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Reviews</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contacts</a></li>
+                    </ul>
+                    <div class="d-flex align-items-center">
+                        <button class="btn btn-icon me-3"><i class="fas fa-search"></i></button>
+                        <button class="btn btn-reserve">Reserve Table</button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="menu-section py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 display-5 fw-bold menu-title">Our Regular Menu Pack</h2>
+
+            <div class="d-flex justify-content-center mb-5">
+                <div class="category-tabs p-2">
+                    <button class="btn category-btn active" data-category="specials">Special Foods</button>
+                    <button class="btn category-btn" data-category="mexican">Mexican</button>
+                    <button class="btn category-btn" data-category="italian">Italian</button>
+                    <button class="btn category-btn" data-category="japanese">Japanese</button>
+                    <button class="btn category-btn" data-category="drinks">Drinks</button>
+                    <button class="btn category-btn" data-category="lunch">Lunch</button>
+                    <button class="btn category-btn" data-category="more">More Items +</button>
+                </div>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 menu-grid">
+
+                <div class="col menu-item italian specials">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="Pasta">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">Pasta</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$35.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col menu-item specials">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="French Fries">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">French Fries</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$55.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col menu-item lunch">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="Chicken Shawarma">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">Chicken Shawarma</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$35.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col menu-item specials">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="Fish Curry">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">Fish Curry</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$35.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col menu-item mexican">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="Pasta">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">Pasta</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$35.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col menu-item mexican">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="French Fries">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">French Fries</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$55.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col menu-item drinks">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="Chicken Shawarma">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">Chicken Shawarma</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$35.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col menu-item drinks">
+                    <div class="menu-card h-100 p-3">
+                        <img src="1.jpg" class="card-img-top" alt="Fish Curry">
+                        <div class="card-body text-center pt-3">
+                            <h5 class="card-title fw-bold">Fish Curry</h5>
+                            <div class="star-rating mb-2">
+                                <i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star active"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="card-text description-text">Pasta is a typical Italian dish usually made from an unleavened dough.</p>
+                            <p class="price-tag fw-bold">$35.00</p>
+                            <button class="btn btn-add-to-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="custom-footer mt-5 pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="fw-bold">Subscribe Our Newsletter</h5>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">Service</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Pre Reservation</a></li>
+                        <li><a href="#">Online Orders</a></li>
+                        <li><a href="#">Foods Place</a></li>
+                        <li><a href="#">Super Chefs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">Reviews</a></li>
+                        <li><a href="#">Reserve Table</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">About</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Benefits</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Our Chefs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="fw-bold">Help</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Career</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center pt-4 border-top footer-copyright">
+                <p class="mb-0">&copy; 2025 Bites. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
